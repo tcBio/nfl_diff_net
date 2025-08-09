@@ -3,6 +3,7 @@ readme.md
 claude.md
 napkin_ai_content.md
 test_nfl_data.py
+demo_*.py
 
 # Python
 __pycache__/
